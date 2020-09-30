@@ -1,0 +1,23 @@
+Welcome to the JavaScript wiki!
+
+## What is Java Script
+JavaScript is the light weight and cross platform scripting language for the Web development. This is also used in developing automation scripts and interacting with DOM.
+
+## How does it run
+Every browser has a JS Engine by default that helps executing the Java Script codes. 
+* Internet Explorer has Chakra
+* Firefox has Spider Monkey
+* Chrome has V8
+
+## Node.Js
+Before we could only run Java script in browsers. Node.Js enables us to run the java script code in our machine. So we can say Node.js is a Runtime environment that executes Java Script outside of a browser. Node.Js is built on top of google chrome's JS engine V8.
+
+## Features
+* JS is client side as well as server side language.
+* JS is light weight and interpreted language, means the code runs as it is and we don't have to transform the code before running.
+* JS is dynamically typed. Let's say we have a variable that holds a number, later we can assign it a string.
+* Function as first class object  
+
+## Installation
+* Install Node.js
+* Install Visual Sudio Code IDE
