@@ -19,12 +19,18 @@ Java Script supports primitive data types - String, Number, Boolean & composite 
 
 ## String Data Type
 <pre>
-//We can assign the string values with single quote or double quotes
+//string values with single quote
 let fname='Biswajit'
 console.log(fname);
 
+//string values with double quote
 let lname="Sundara"
 console.log(lname);
+
+//when we have a single quote inside the string then use double quotes else it will error
+let para="I've a pen"
+console.log(para);
+
 </pre>
 
 ## Usage of Back Ticks
@@ -34,6 +40,8 @@ let fname='Biswajit'
 console.log("My name is" +fname);
 console.log(`My name is ${fname}`);
 </pre>
+
+
 
 
 
