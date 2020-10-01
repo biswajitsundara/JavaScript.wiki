@@ -140,3 +140,19 @@ fun1()
 * They are all hoisted to the top of their scope. But while var variables are initialized with undefined, let and const variables are not initialized.
 * While var and let can be declared without being initialized, const must be initialized during declaration.
 
+## How to check the data type of variable
+We can check the data type of variable using `typeof` keyword.
+<pre>
+let name="biswajit";
+let strype= typeof name;
+console.log(strype);
+
+let age=30;
+let numtype=typeof age;
+console.log(numtype);
+
+let married=true;
+let blntype=typeof married;
+console.log(blntype);
+</pre> 
+
