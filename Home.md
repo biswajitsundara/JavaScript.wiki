@@ -21,3 +21,6 @@ Before we could only run Java script in browsers. Node.Js enables us to run the 
 ## Installation
 * Install Node.js
 * Install Visual Sudio Code IDE
+
+## Execution
+To run the java script files use command `node filename.js`
