@@ -21,3 +21,10 @@ x=add(2,3);
 
 console.log(x);
 </pre>
+
+## New Function
+<pre>
+let addnum= new Function("a","b","return a+b");
+
+console.log(addnum(4,5));
+</pre>
