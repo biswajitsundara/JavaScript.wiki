@@ -76,3 +76,31 @@ console.log("arr[0] is of type= "+flg);  //This will return string
 flg= typeof arr[1];
 console.log("arr[0] is of type= "+flg); //This will return number
 </pre>
+
+## Array concatenation
+We can merge multiple arrays and create one array.
+
+<pre>
+ let stars=["Ayushman","Akshay","Ranveer"];
+ let actors=["Paresh","Anupam","Nasir"];
+ let actress=["Kareena","Priyanka","Aishwarya"];
+
+ let starcast= stars.concat(actors,actress);
+ for(i=0;i&lt;starcast.length;i++)
+ console.log(starcast[i]);
+</pre>
+
+## Array Entries
+Create an Array Iterator object, and create a loop that iterates each key/value pair
+<pre>
+let brands=["adidas","Rebok","Puma"];
+let itr=brands.entries();
+for(let ele of itr)
+console.log(ele);
+
+------------------------
+OUTPUT
+[ 0, 'adidas' ]
+[ 1, 'Rebok' ]
+[ 2, 'Puma' ]
+</pre>
