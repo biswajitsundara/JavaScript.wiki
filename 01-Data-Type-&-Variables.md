@@ -155,3 +155,28 @@ let married=true;
 let blntype=typeof married;
 console.log(blntype);
 </pre> 
+
+## Variable Scope
+If anything is declared outside of the function, that becomes global variable and can be used by all the functions, however if anything is declared within a function /block then the scope of the variables are limited to the function/ block.
+<pre>
+let x=10;
+
+function one()
+{
+   let y=20+x;
+   console.log(y)
+}
+
+function two()
+{
+    //This will error as y is limited to function one only
+    //let z=30+y; 
+
+    //This will work fine as x is global
+    let z= 30+x;
+    console.log(z);
+}
+
+one();
+two();
+</pre>
