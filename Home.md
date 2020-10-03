@@ -24,3 +24,11 @@ Before we could only run Java script in browsers. Node.Js enables us to run the 
 
 ## Execution
 To run the java script files use command `node filename.js`
+
+## Comments
+* Single line comments - //this is a comment
+* Multi line comments - /* multi line comment */
+
+## Statement Closure
+Java script statements will work fine if we or we don't put the semicolon (;) at the end of the statements. However some times it will cause issues
+so its always a best practice to close each and every statements using semicolon at the end.
