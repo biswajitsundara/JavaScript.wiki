@@ -22,29 +22,57 @@ let movies=[3];
 movies[0]="Frozen";
 movies[1]="Harry Potter";
 movies[2]="Kungfu Panda";
-for (i=0;i<movies.length;i++)
+for (i=0;i&lt;movies.length;i++)
 console.log(movies[i]);
 </pre>
 
-## Print Array Elements
+## Array Example 1
 <pre>
 let cars = ["Saab", "Volvo", "BMW"];
-for (i=0;i<cars.length;i++)
+for (i=0;i&lt;cars.length;i++)
 console.log(cars[i]);
 </pre>
 
+## Array Example 2
 <pre>
 let fruits = new Array("mango", "apple", "grape");
-for (i=0;i<fruits.length;i++)
+for (i=0;i&lt;fruits.length;i++)
 console.log(fruits[i]);
 console.log("First element="+ fruits[0]);
 </pre>
 
+## Array Example 3
 <pre>
 let city=[];
 city[0]='Chennai';
 city[1]='Bangalore';
 city[2]='Hyderabad';
-for(i=0;i<city.length;i++)
+for(i=0;i&lt;city.length;i++)
 console.log(city[i]);
+</pre>
+
+## Check if Array
+<pre>
+let x=5;
+let flag= Array.isArray(city);
+console.log("city is an array= " + flag);    //This will return true
+
+flag= Array.isArray(x);
+console.log("x is an array= " +flag);        //This will return false
+
+flag= fruits instanceof Array;  
+console.log("fruits is an array= " +flag);   //This will return true
+</pre>
+
+## Array Element Data Type
+<pre>
+let arr=[];
+arr[0]="Biswajit";
+arr[1]=10;
+
+let flg= typeof arr[0];
+console.log("arr[0] is of type= "+flg);  //This will return string
+
+flg= typeof arr[1];
+console.log("arr[0] is of type= "+flg); //This will return number
 </pre>
