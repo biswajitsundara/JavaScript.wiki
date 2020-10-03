@@ -28,3 +28,61 @@ let addnum= new Function("a","b","return a+b");
 
 console.log(addnum(4,5));
 </pre>
+
+## Basic Arrow Functions
+The arrow functions feature allows us to write functions that are less verbose.
+
+<pre>
+Let's say we have a function like this
+
+product = function (a, b) 
+{
+  return a * b; 
+}
+
+let res = product(2, 3);
+
+console.log(res);
+</pre>
+
+The same can be written using arrow functions. Just drop the keyword `functions` and introduce `=>` between the parameters and starting curly brace
+
+<pre>
+product = (a,b) =>{
+    return a*b;
+}
+
+let res = product(2, 3);
+
+console.log(res);
+</pre>
+
+## Arrow Function Examples
+
+1. If we have **multiple argument** and a single statement in the function and that's a return statement. Then we can use this way
+<pre>
+product = (a,b) => a*b;
+
+let res = product(2, 3);
+
+console.log(res);
+</pre>
+
+2. If we have **single argument** and single return statement in the function then we can do this way
+
+<pre>
+increment = a => a+300;
+
+let sal = increment(200);
+
+console.log(sal);
+</pre>
+
+3. If we have **no argument** and single return statement in the function then we can do this way
+<pre>
+square= () => 2*2
+
+let sq= square();
+
+console.log(sq);
+</pre>
