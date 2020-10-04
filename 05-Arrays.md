@@ -129,3 +129,14 @@ console.log("Arjuna is a pandav " +flag);
 flag= pandavas.includes("Duryodhana");
 console.log("Duryodhana is a pandav " +flag);
 </pre>
+
+## Index Of
+The `indexOf()` method is used to search the position of a particular element in a given array. The index of first element is always start with zero. Returns -1 if the element is not found. If there are multiple matching elements, it returns the first element that's found. You can use `lastIndexOf()` method if you want to get the last matching element.
+<pre>
+let nonveg=["checken","fish", "prawn"];
+let index=nonveg.indexOf("fish");
+console.log("Index of fish "+index);
+
+index=nonveg.indexOf("crab");
+console.log("Index of crab "+index);
+</pre>
