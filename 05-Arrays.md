@@ -104,3 +104,28 @@ OUTPUT
 [ 1, 'Rebok' ]
 [ 2, 'Puma' ]
 </pre>
+
+## Array Filtering
+The `filter()` method filters and extracts the element(s) of an array satisfying the provided condition. It doesn't change the original array.
+<pre>
+let status=["Completed", "InProgress","Ordered","Completed","Ordered"];
+let val="Completed";
+let filtered=status.filter(function(item){
+       if(val===item)
+       return val;
+ });
+
+console.log(filtered);
+console.log(filtered[0]);
+</pre>
+
+## Array Includes
+The `includes()` method checks whether the elemenet exists in the array or not. It returns true if an array contains the element, otherwise false.
+<pre>
+let pandavas=["Yudhistir","Bhima","Arjuna","Nakul","Sahdev"];
+let flag= pandavas.includes("Arjuna");
+console.log("Arjuna is a pandav " +flag);
+
+flag= pandavas.includes("Duryodhana");
+console.log("Duryodhana is a pandav " +flag);
+</pre>
