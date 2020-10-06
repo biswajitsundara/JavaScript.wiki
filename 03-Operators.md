@@ -100,3 +100,36 @@ console.log(gen.next().value);
 //This returns the generated value from the function however not all at the same time
 we will have to use the next().value to execute and fetch the value. 
 </pre>
+
+## Difference between == and ===
+== means equal and returns true if values match however === means identical and will return true only if values & data types both match.
+<pre>
+function equal()
+{
+   let a=10;
+   let b="10";
+
+   if(a==b)
+   {
+       console.log('equals');
+   }
+}
+
+function identical()
+{
+   let a=10;
+   let b="10";
+
+   if(a===b)
+   {
+       console.log('identical');
+   }
+   else
+   {
+    console.log('not identical');
+   }
+}
+equal();
+identical();
+</pre>
+So you will see it will print equals and not identical because even though the values are same, one is number and another one is string data type.
