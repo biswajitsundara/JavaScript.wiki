@@ -104,3 +104,17 @@ switch(input)
             break;        
 }
 </pre>
+
+## Continue
+The continue statement terminates the execution of the current iteration. It continues with the next iteration of the loop. In the example below it's going to print only 5 because everytime the if condition is satisfied it will break the current iteration and move to the next iteration of the loop.
+<pre>
+let number = 0;
+while(number < 5){
+    number++;
+
+    if(number < 5){
+        continue;
+    }
+    console.log(number)
+}
+</pre>
