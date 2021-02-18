@@ -1,4 +1,6 @@
-JavaScript arrays are used to store multiple values in a single variable. This can contain values of different data types however its always the best practice to store similar data type values.
+JavaScript arrays are used to store multiple values in a single variable. 
+* This can contain values of different data types however best practice is to store similar data type values.
+* Array index starts from `0` (zero)
 
 ## Array Declaration
 We can assign the values directly to the array variable or we can first declare the array variable and later assign the values.
@@ -36,8 +38,8 @@ console.log(cars[i]);
 ## Array Example 2
 <pre>
 let fruits = new Array("mango", "apple", "grape");
-for (i=0;i&lt;fruits.length;i++)
-console.log(fruits[i]);
+for (let fruit of fruits)
+console.log(fruit);
 console.log("First element="+ fruits[0]);
 </pre>
 
@@ -49,6 +51,15 @@ city[1]='Bangalore';
 city[2]='Hyderabad';
 for(i=0;i&lt;city.length;i++)
 console.log(city[i]);
+</pre>
+
+
+## Array with index
+<pre>
+let tools=["Cypress","Karate","Selenium"];
+tools.forEach((tool,index)=>{
+  console.log(index+'---'+tool);
+});
 </pre>
 
 ## Check if Array
