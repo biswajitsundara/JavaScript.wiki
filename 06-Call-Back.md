@@ -18,3 +18,22 @@ function myFirst() {
 
 ## CallBack
 A callback is a function passed as an argument to another function.
+<pre>
+function myDisplayer(some) {
+    console.log(some);
+}
+  
+function myCalculator(num1, num2, myCallback) {
+    let sum = num1 + num2;
+    myCallback(sum);
+}
+
+//This is one way of passing the function
+myCalculator(5, 5, function (some){
+     console.log(some);
+ });
+
+//This is another way of passing the function
+//Please note function parenthesis should not be used. don't use `myDisplayer()`
+myCalculator(5, 5, myDisplayer);
+</pre>
