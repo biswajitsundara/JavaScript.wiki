@@ -96,7 +96,9 @@ switch(day)
                    break;
 
     case "tuesday": console.log('Today is Tuesday');
-                   break;         
+                   break; 
+
+    default: console.log('Invalid input');        
 }
 </pre>
 
