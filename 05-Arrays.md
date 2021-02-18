@@ -1,4 +1,4 @@
-JavaScript arrays are used to store multiple values in a single variable.
+JavaScript arrays are used to store multiple values in a single variable. This can contain values of different data types however its always the best practice to store similar data type values.
 
 ## Array Declaration
 We can assign the values directly to the array variable or we can first declare the array variable and later assign the values.
