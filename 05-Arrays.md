@@ -151,3 +151,22 @@ console.log("Index of fish "+index);
 index=nonveg.indexOf("crab");
 console.log("Index of crab "+index);
 </pre>
+
+## Object Array
+<pre>
+const persons = [
+    {
+        name:"Alex",
+        age:"21"
+    },
+    {
+        name:"John",
+        age:"31"
+    }
+];
+
+for (let i=0;i&lt;persons.length;i++){
+    console.log(persons[i].name);
+    console.log(persons[i].age);
+}
+</pre>
