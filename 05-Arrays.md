@@ -130,6 +130,40 @@ console.log(filtered);
 console.log(filtered[0]);
 </pre>
 
+## Array Map
+The `map()` method will transform the array 
+<pre>
+let transformArray = [1,2,3,4].map((n)=>{
+    return n*n;
+})
+console.log(transformArray);
+</pre>
+Get the full name from the first and last names using map concept.
+<pre>
+let persons = [
+    {firstname : "Malcom", lastname: "Reynolds"},
+    {firstname : "Kaylee", lastname: "Frye"},
+    {firstname : "Jayne", lastname: "Cobb"}
+  ];
+
+function getFullName(item) {
+    let fullname = [item.firstname,item.lastname].join(" ");
+    return fullname;
+}
+    
+let fullnames= persons.map(getFullName);
+console.log(fullnames);
+</pre>
+
+## Array Reduce
+Let's say we have an array of amounts and want to add them all up.
+<pre>
+const euros = [29.76, 41.85, 46.5];
+const sum = euros.reduce((total, amount) => total + amount); 
+console.log(sum); 
+</pre>
+This will print 118.11
+
 ## Array Includes
 The `includes()` method checks whether the elemenet exists in the array or not. It returns true if an array contains the element, otherwise false.
 <pre>
