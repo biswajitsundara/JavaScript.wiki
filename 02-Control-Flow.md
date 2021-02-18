@@ -1,5 +1,13 @@
 Usually the statements execute one after another however using control flow statements we can control which statements to execute, how many times etc.
-
+## If
+If the condition is `true ` then the if block gets executed.
+<pre>
+let flag=true;
+if(flag){
+console.log('condition met')
+}
+</pre>
+If we put flag = false then the if block will not be executed.
 ## If Else
 If the condition satisfies then it will execute the statement within the if block else the statement from else block. 
 <pre>
