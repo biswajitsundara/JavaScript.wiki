@@ -27,7 +27,7 @@ let para="I've a pen"
 console.log(para);
 </pre>
 
-## Usage of Back Ticks
+## Template Literals (Usage of Back Ticks)
 Now a days back ticks are widely used. We can use $ symbol and the variable directly when we use back ticks. Look at the example below.
 <pre>
 let fname='Biswajit'
