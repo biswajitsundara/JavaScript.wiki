@@ -127,32 +127,3 @@ console.log(30);
 c="Thirty";
 console.log(c);
 </pre>
-
-## Java Script Objects
-We can group relevant values as an object and its really helpful.
-<pre>
-const person = {
-    name: "Biswajit",
-    age: 32,
-    gender:"male"
-};
-
-console.log(person);  //sometimes it will return object so use JSON.stringify
-console.log(JSON.stringify(person));
-console.log(person.name);
-console.log(Object.values(person));
-</pre>
-Nested Object
-<pre>
-let citizen = {
-    name: "Priyanka",
-    adhar: 56523134,
-    address : {
-       firstLine: "10 Park Street",
-       stateCode: "IL",
-       zipCode: "2130"
-    }
-};
-
-console.log(citizen);
-</pre>
