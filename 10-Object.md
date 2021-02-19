@@ -1,0 +1,63 @@
+Objects are variables too but it has a group of values. Usually we group relevant values and call it as object. Every object has `properties` and `values` for them. For example, a car object will have name, model, weight, color etc.
+
+## Simple Object
+<pre>
+const person = {
+    name: "Biswajit",
+    age: 32,
+    gender:"male"
+};
+
+console.log(person);  //sometimes it will return object so use JSON.stringify
+console.log(JSON.stringify(person));
+console.log(person.name);
+console.log(Object.values(person));
+</pre>
+
+## Nested Object
+<pre>
+let citizen = {
+    name: "Priyanka",
+    adhar: 56523134,
+    address : {
+       firstLine: "10 Park Street",
+       stateCode: "IL",
+       zipCode: "2130"
+    }
+};
+
+console.log(citizen);
+</pre>
+
+## Enhanced Object Properties
+We can pass the values for the properties to an object and use it later. Here we have used the same name of the property in the parameter so instead of `name:name` we can also say just `name`
+<pre>
+const calculator = (name) =>{
+   return {
+       //name:name
+       name,
+   }
+}
+const calc = calculator("casio");
+console.log(calc.name);
+</pre>
+
+## Object with methods
+Methods are like actions of an object. For example, car object can have action for start(), drive(), stop() etc. Here instead of `add:function(n1,n2)` we are directly giving `add(n1,n2)` both are correct.
+<pre>
+const calculator = (name) =>{
+   return {
+       //name:name,
+       name,
+
+       //add: function(n1,n2){
+       add(n1,n2){
+           return n1+n2;
+       }
+   }
+}
+
+const calc = calculator("casio");
+console.log(calc.name);
+console.log(calc.add(2,2));
+</pre>
