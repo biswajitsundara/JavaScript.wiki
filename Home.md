@@ -45,6 +45,7 @@ Ecma Script is the organization that standardizes Java Script. On 2015 it releas
 * JavaScript Symbol
 * Default Parameters
 * Function Rest Parameter
+* Map & Set collections
 * Array.find()
 * Array.findIndex()
 * New Number Properties
