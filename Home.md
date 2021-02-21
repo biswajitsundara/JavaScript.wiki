@@ -32,3 +32,22 @@ To run the java script files use command `node filename.js`
 ## Statement Closure
 Java script statements will work fine if we or we don't put the semicolon (;) at the end of the statements. However some times it will cause issues
 so its always a best practice to close each and every statements using semicolon at the end.
+
+## ES6
+Ecma Script is the organization that standardizes Java Script. On 2015 it released a new version with lot of good features, that is called ES6. Earlier version was ES5. Below are the features in ES6 which were not available in ES5
+
+* The let keyword
+* The const keyword
+* JavaScript Arrow Functions
+* JavaScript For/of
+* JavaScript Classes
+* JavaScript Promises
+* JavaScript Symbol
+* Default Parameters
+* Function Rest Parameter
+* Array.find()
+* Array.findIndex()
+* New Number Properties
+* New Number Methods
+* New Global Methods
+* JavaScript Modules
