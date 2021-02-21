@@ -34,3 +34,49 @@ console.log(`${kar} & ${deep}`);
 console.log(restOfNames);
 </pre>
 
+## Without Object Destructuring
+<pre>
+
+const actress = {
+    fname: "Aishwarya",
+    surname: "Rai",
+    gender: "female",
+    address:{
+       state : "Maharashtra", 
+       country: "India",
+         location:{
+            building:"jalsa",
+            street:"Andheri west"
+         }  
+    }
+}
+
+const fname = actress.fname;
+const gender = actress.gender;
+const state = actress.address.state;
+const building = actress.address.location.building;
+
+console.log(fname);
+console.log(gender);
+console.log(state);
+console.log(building);
+</pre>
+
+## Object Destructuring
+<pre>
+const {fname, gender} = actress;
+console.log(fname);
+console.log(gender);
+</pre>
+
+## Extracting Nested Object Values
+<pre>
+
+const {fname, gender, address: {country : thecountry}, 
+                      address: {location: { building: thebuilding}} 
+                      } = actress;
+console.log(fname);
+console.log(gender);
+console.log(thecountry);
+console.log(thebuilding);
+</pre>
