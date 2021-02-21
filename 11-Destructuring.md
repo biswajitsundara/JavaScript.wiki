@@ -1,0 +1,1 @@
+The destructuring assignment is a JavaScript expression that unpacks values from arrays or objects, into distinct variables.
