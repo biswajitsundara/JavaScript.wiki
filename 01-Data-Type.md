@@ -37,3 +37,19 @@ console.log(salary);
 let married=true
 console.log(married);
 </pre>
+
+## How to check the data type of variable
+We can check the data type of variable using `typeof` keyword.
+<pre>
+let name="biswajit";
+let strype= typeof name;
+console.log(strype);
+
+let age=30;
+let numtype=typeof age;
+console.log(numtype);
+
+let married=true;
+let blntype=typeof married;
+console.log(blntype);
+</pre> 
