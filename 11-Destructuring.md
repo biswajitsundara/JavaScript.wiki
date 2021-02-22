@@ -78,3 +78,14 @@ console.log(gender);
 console.log(thecountry);
 console.log(thebuilding);
 </pre>
+
+## Naming Convention
+If we notice above examples, the object property names (like fname, gender) are used as variable names while destructuring and it works. However if we want to read the property but assign it to a variable with different name, then we need to follow the below.
+<pre>
+const {fname: thename, gender: thegender} = actress; 
+console.log(thename);
+console.log(thegender);
+</pre>
+
+
+This can be used with loops, function parameters etc. For more information refer - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
