@@ -72,3 +72,49 @@ const interval = setInterval(()=>{
 5
 This generator is done
 </pre>
+
+## Generator & Promises 
+This will make codes more cleaner and easy to debug. 
+
+<b>Without Generator</b>
+<br>Problems with this approach is look at the layers. If we have to catch errors then we will have to write catch block for all the promises which will make it more ugly.
+<pre>
+const getRandomUsers = ((numberOfUsers)=>{
+    const fetchUsers = fetch(`https://randomuser.me/api/?results=${numberOfUsers}`);
+    console.log(fetchUsers);
+    fetchUsers.then((response)=>{
+        response.json().then((randomusers)=>{
+             console.log(JSON.stringify(randomusers));
+             console.log(JSON.stringify(randomusers.results.length));
+
+             randomusers.results.array.forEach(user => {
+                 const {gender, email} = user;
+                 console.log(`${gender} ${email}`);
+             });
+        })
+    })
+})
+
+getRandomUsers(5);
+</pre>
+
+<b>Coroutine</b>
+<br>For this we will have to install 'bluebird' library. Here we are using promises and generators together and it makes the code much cleaner and to debug easily.
+<pre>
+import { coroutine as co } from 'bluebird';
+
+const getRandomUsers = co(function* (numberOfUsers) {
+    const fetchUsers = yield fetch(`https://randomuser.me/api/?results=${numberOfUsers}`);
+    const response = yield fetchUsers.json();
+    return response;
+});
+
+getRandomUsers(10).then((randomusers) => {
+    randomusers.results.array.forEach(user => {
+        const { gender, email } = user;
+        console.log(`${gender} ${email}`);
+    });
+}).catch((err)=>{
+    console.log(err);
+})
+</pre>
