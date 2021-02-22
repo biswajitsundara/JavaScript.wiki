@@ -71,10 +71,8 @@ console.log(gender);
 
 ## Extracting Nested Object Values
 <pre>
-
-const {fname, gender, address: {country : thecountry}, 
-                      address: {location: { building: thebuilding}} 
-                      } = actress;
+const {fname, gender, address: {country : thecountry} } = actress; 
+const {address: {location: { building: thebuilding}} } = actress;
 console.log(fname);
 console.log(gender);
 console.log(thecountry);
