@@ -76,3 +76,24 @@ car1.service();
 * It is executed automatically when a new object is created
 * It is used to initialize object properties
 * If we do not define a constructor method, JavaScript will add an empty constructor method.
+
+## Static Methods Variables
+Static members are created at the class level and initialized only once. It doesn't matter how many objects we create out of the class.
+<pre>
+class employee{
+    
+    static companyLocation;
+
+    constructor(name){
+        this.name= name;
+    }
+
+    static companyName(){
+        console.log("Google.co");
+        this.companyLocation = "125 Park Avenue";
+    }
+}
+
+employee.companyName();
+console.log(employee.companyLocation); 
+</pre>
