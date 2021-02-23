@@ -29,6 +29,7 @@ console.log(movies[i]);
 </pre>
 
 ## Array Example 1
+Create array by assigning the values and use `for loop` to traverse.
 <pre>
 let cars = ["Saab", "Volvo", "BMW"];
 for (i=0;i&lt;cars.length;i++)
@@ -36,6 +37,7 @@ console.log(cars[i]);
 </pre>
 
 ## Array Example 2
+Create array by using the `new Array()` and use `for each` loop to traverse.
 <pre>
 let fruits = new Array("mango", "apple", "grape");
 for (let fruit of fruits)
@@ -44,6 +46,7 @@ console.log("First element="+ fruits[0]);
 </pre>
 
 ## Array Example 3
+Create array by assigning values based on the index.
 <pre>
 let city=[];
 city[0]='Chennai';
@@ -54,12 +57,33 @@ console.log(city[i]);
 </pre>
 
 
-## Array with index
+## Array Traversal For Each Loop
 <pre>
 let tools=["Cypress","Karate","Selenium"];
 tools.forEach((tool,index)=>{
   console.log(index+'---'+tool);
 });
+</pre>
+
+## Dynamic Array with Push/Pop
+We can first declare the array and then insert the values using `push()` and remove element using `pop()`
+<pre>
+const fruits = [];
+
+fruits.push("Apple");
+fruits.push("Mango");
+fruits.push("Grape");
+
+for(let fruit of fruits){
+    console.log(fruit);
+}
+
+//Removes the last element
+fruits.pop();
+
+for(let fruit of fruits){
+    console.log(fruit);
+}
 </pre>
 
 ## Check if Array
