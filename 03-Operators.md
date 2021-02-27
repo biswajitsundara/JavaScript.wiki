@@ -51,56 +51,6 @@ The same thing can be easily done using ternary operator
 (a>b) ? console.log('a is greater than b') : console.log('b is greater than a');
 </pre>
 
-## Yield Operator
-
-* yield operator helps to pause and resume a function in any time asynchronously
-* Also it helps to return value from a generator function.
-
-<pre>
-function* process() 
-{
-    console.log('Start process 1');
-    console.log('Pause process2 until call next()');
-
-    yield;
-
-    console.log('Resumed process2');
-    console.log('Pause process3 until call next()');
-
-    yield;
-
-    console.log('Resumed process3');
-    console.log('End of the process function');
-}
-
-let _process = process();
-_process.next();
-
-//We will have to write _process.next() every time to execute the code block as yield pauses the execution 
-and resumes only when we make a call using the next method.
-</pre>
-
-<pre>
-function *squareGen(x) 
-{
-    let i;
-    let j;
-    for (i = 2; i < x; i++) 
-    {
-        yield i*i;
-    }
-}
-
-let gen = squareGen(5);
-
-console.log(gen.next().value);
-console.log(gen.next().value);
-console.log(gen.next().value);
-
-//This returns the generated value from the function however not all at the same time
-we will have to use the next().value to execute and fetch the value. 
-</pre>
-
 ## Difference between == and ===
 == means equal and returns true if values match however === means identical and will return true only if values & data types both match.
 <pre>
