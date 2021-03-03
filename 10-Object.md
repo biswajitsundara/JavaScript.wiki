@@ -61,3 +61,18 @@ const calc = calculator("casio");
 console.log(calc.name);
 console.log(calc.add(2,2));
 </pre>
+
+## Fetching Object Values
+If we want to fetch values from object using the field name as key.
+<pre>
+function getUser(key) {
+    let user = {
+        uname: 'Biswajit',
+        age: 21
+    }
+ console.log(user[key]);
+}
+
+getUser('age');
+
+</pre>
