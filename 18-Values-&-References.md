@@ -44,3 +44,69 @@ console.log(sperson);
 * Though we are changing the name in first object, the value in second object will reflect the same
 * Because here sperson variable has the reference of the data of fperson
 * So if the data for the object fperson changes, it will reflect the changes on sperson also. 
+
+## Same Objects
+Let's say if we create two objects with same data. 
+* Even though data is same it will not have value reference.
+* The data will be created in two different places in memory
+* The reference by value comes only when we assign a object variable to another variable.
+<pre>
+let fperson = {
+    name: "Anushka",
+    age: 32,
+    hobbies: ['sports', 'cooking']
+};
+
+let sperson = {
+    name: "Anushka",
+    age: 32,
+    hobbies: ['sports', 'cooking']
+};
+
+console.log(fperson);
+fperson.name = 'Ananya';
+console.log(sperson);
+</pre>
+* This will print the objects as it is. 
+* There's no link between fperson & sperson so changes to fperson won't impact sperson
+
+## Clone Objects
+So how can we copy/clone the objects without having the reference? let's see
+* We need to use `Object.assign({},existing object)`
+* The first parameter is empty
+* But remember Object.assign doesn't do a deep clone
+* If we change the array in first object, it will reflect the changes in second object
+* Because Array is also reference types.
+* We can use external libraries like `loadlash` for deep clone
+<pre>
+let fperson = {
+    name: "Anushka",
+    age: 32,
+    hobbies: ['sports', 'cooking']
+};
+
+let sperson = Object.assign({}, fperson);
+fperson.name = "Ayesha";
+fperson.hobbies.push('reading');
+console.log(sperson);
+</pre>
+* This will print the object with name: Anushka because the sperson is a new object
+* And there's no reference between fperson & sperson.
+
+## Clone Array
+We can use `slice` method if we want to copy the arrays without having reference.
+<pre>
+let fperson = {
+     name: "Anushka",
+     age: 32,
+     hobbies: ['sports', 'cooking']
+};
+
+let hobbies = fperson.hobbies;
+let hobbies1 = fperson.hobbies.slice();
+fperson.hobbies.push('reading');
+console.log(hobbies);
+console.log(hobbies1);
+</pre>
+* This will print ['sports', 'cooking','reading'] for hobbies because it has reference.
+* And print ['sports', 'cooking'] for hobbies1 because it has created a new array element and there's no reference.
