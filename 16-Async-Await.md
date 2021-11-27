@@ -90,3 +90,36 @@ logName("Biswajit").then((result) => {
 })
 </pre>
 The promise will send reject in 1 second, so it will throw error and will be caught in the catch block.
+
+## Simple Example
+<pre>
+const fun1 = ( async ()=>{
+  
+    const num = new Promise((resolve, reject)=>{
+        setTimeout(()=>{
+            console.log("Hello");
+             resolve(5);
+          },2000);
+    })
+
+    const result = await num;
+    return result;
+
+});
+
+//We can unpack the value from promise object using then
+fun1().then((data)=>{
+    console.log(data);
+})
+
+
+//We can assign the value returned from await function
+const fun2 = async ()=>{
+    const num1 = await fun1();
+    console.log(num1);
+}
+
+
+//Invoke the function
+fun2();
+</pre>
