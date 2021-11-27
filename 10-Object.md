@@ -76,3 +76,19 @@ function getUser(key) {
 getUser('age');
 
 </pre>
+
+## Create Dynamic Objects
+We can create objects during run time with dynamic key and property values.
+<pre>
+const actors = ['Sahrukh','Akshay','Ajay','Saif'];
+const wives = ['Gauri','Twinkle','Kajol','Kareena'];
+const coupleObj = {};
+let i=0;
+actors.forEach((actor)=>{
+    coupleObj[actor]= wives[i];
+    i++;
+});
+
+console.log(coupleObj);
+console.log(coupleObj.Sahrukh);
+</pre>
