@@ -1,19 +1,50 @@
 Java Script functions really help in achieving code re usability and ensuring modular design approach.
 
-## Basic function
-Function starts with keyword `'function'`
-<pre>function display()
-{
+Java script functions can be categorized in five ways
+1. Anonymous function
+2. Regular function
+3. Function expression
+4. New function
+5. Arrow function
+
+# Anonymous Function
+Anonymous function is the java script function that doesn't have a name.
+* This is not recommended for regular use.
+* The syntax of the function is
+<pre>
+function(){
+}
+</pre>
+* This is useful when we pass a function as an argument to another function
+<pre>
+setTimeout(function () {  
+    console.log('Execute later after 1 second')  
+}, 1000);  
+</pre>
+* Immediate execution of the function
+<pre>
+(function() {  
+    console.log('Hello');  
+})();
+</pre>
+
+
+# Regular function
+Regular function is the default way of writing the functions and is recommended to use.
+
+### Basic function
+Function starts with keyword `function` and followed by function `name`
+<pre>
+function display(){
     console.log('Hello');
 }
 </pre>
 using the function name we can call it
 <pre>display();</pre>
 
-## Functions with arguments
+###  Functions with arguments
 <pre>
-function add(a,b)
-{
+function add(a,b){
     return a+b;
 }
 
@@ -21,6 +52,8 @@ x=add(2,3);
 
 console.log(x);
 </pre>
+
+# Function Expression
 
 ## New Function
 <pre>
