@@ -10,22 +10,27 @@ Java script functions can be categorized in five ways
 # Anonymous Function
 Anonymous function is the java script function that doesn't have a name.
 * This is not recommended for regular use.
-* The syntax of the function is
-<pre>
-function(){
-}
-</pre>
+* The syntax of the function is `function(){}`
+
+### Used as Callback function
 * This is useful when we pass a function as an argument to another function
 <pre>
 setTimeout(function () {  
     console.log('Execute later after 1 second')  
 }, 1000);  
 </pre>
-* Immediate execution of the function
+
+### Self Invoking Functions
+* Self invoking functions are anonymous functions and it doesn't require any calls to execute the function
+* These are immediately invoked function
+* It doesn't pollute the global scope and forgotten immediately after the execution.
+
 <pre>
-(function() {  
-    console.log('Hello');  
-})();
+(function () {
+    console.log('Hello');
+  })();
+</pre>
+
 </pre>
 
 
@@ -86,13 +91,3 @@ console.log(addnum(4,5));
 </pre>
 It depends on the situation to create the functions this way. Usually functions are created other ways.
 
-# Self Invoking Functions
-* It doesn't require any calls to execute the function
-* These are immediately invoked function
-* It doesn't pollute the global scope and forgotten immediately after the execution.
-
-<pre>
-(function () {
-    console.log('Hello');
-  })();
-</pre>
