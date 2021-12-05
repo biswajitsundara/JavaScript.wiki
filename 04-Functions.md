@@ -54,12 +54,47 @@ console.log(x);
 </pre>
 
 # Function Expression
+When the function is assigned to a constant/variable, it's called function expression.
+* We can have named or anonymous function expression 
+* Declared functions are `hoisted` but function expressions are not `hoisted`
+* The declared functions will be available to the entire application
+* However function expressions are available to the code below its initialization.
 
-## New Function
+### Anonymous Function Expression
+<pre>
+const sum = function(a,b) {
+    return a+b;
+}
+
+console.log(sum(2,3));
+</pre>
+### Named Function Expression
+<pre>
+const sum = function add(a,b) {
+    return a+b;
+}
+
+console.log(sum(2,3));
+</pre>
+
+# New Function
+Java script has a built in function constructor `Function()` 
 <pre>
 let addnum= new Function("a","b","return a+b");
 
 console.log(addnum(4,5));
+</pre>
+It depends on the situation to create the functions this way. Usually functions are created other ways.
+
+# Self Invoking Functions
+* It doesn't require any calls to execute the function
+* These are immediately invoked function
+* It doesn't pollute the global scope and forgotten immediately after the execution.
+
+<pre>
+(function () {
+    console.log('Hello');
+  })();
 </pre>
 
 ## Basic Arrow Functions
