@@ -92,3 +92,32 @@ actors.forEach((actor)=>{
 console.log(coupleObj);
 console.log(coupleObj.Sahrukh);
 </pre>
+
+## Filter Object Array
+We can filter the object array based on a condition. 
+
+<pre>
+const persons = [
+    {
+      name: "John",
+      age: 30,
+      gender: "male",
+    },
+    {
+      name: "Jenny",
+      age: 20,
+      gender: "female",
+    },
+    {
+      name: "Shawn",
+      age: 40,
+      gender: "male",
+    },
+  ];
+
+  const females = persons.filter((person) => {
+    return person.gender == "female";
+  });
+
+  console.log(females);
+</pre>
