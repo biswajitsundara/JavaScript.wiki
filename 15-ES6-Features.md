@@ -29,27 +29,13 @@ let age = 21;
 ### 4. Destructuring
 A way to unpack values from arrays and objects into separate variables.
 ```js
-// Object destructuring
 const person = {
-  firstName: 'John',
-  lastName: 'Doe',
+  Name: 'John',
   age: 30,
 };
 
-const { firstName, lastName, age } = person;
-
+const { Name, age } = person;
 console.log(firstName); // Output: John
-console.log(lastName); // Output: Doe
-console.log(age); // Output: 30
-
-// Array destructuring
-const numbers = [1, 2, 3, 4, 5];
-
-const [first, second, ...rest] = numbers;
-
-console.log(first); // Output: 1
-console.log(second); // Output: 2
-console.log(rest); // Output: [3, 4, 5]
 ```
 
 ### 5. Spread operator
