@@ -124,30 +124,22 @@ console.log(person); // Output: { name: 'Alice', age: 30 }
 ### 8. Classes
 A new syntax for creating object-oriented classes.
 ```js
-class Animal {
-  constructor(name, sound) {
-    this.name = name;
-    this.sound = sound;
+class Greet{
+    constructor(message) {
+      this.message= message;
+    }
+  
+    doWish() {
+      console.log(`I wish you ${this.message}`);
+    }
   }
 
-  makeSound() {
-    console.log(`${this.name} says ${this.sound}`);
-  }
-}
-
-const cat = new Animal('Cat', 'Meow');
-cat.makeSound(); // Output: "Cat says Meow"
+const greet = new Greet('Good Morning');
+greet.doWish();
 ```
-```js
-class Dog extends Animal {
-  constructor(name) {
-    super(name, 'Woof');
-  }
-}
+Inheritance is also supported E.g `class Hello extends Greet`
 
-const dog = new Dog('Rex');
-dog.makeSound(); // Output: "Rex says Woof"
-```
+
 
 
 ### 9. Promises
