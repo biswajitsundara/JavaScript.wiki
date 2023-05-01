@@ -1,39 +1,43 @@
-## Arithmetic Operators
+## 1. Arithmetic Operators
 Java script supports the arithmetic operators - 
-<pre>
+```js
 Addition (+), Subtraction (-), Multiplication (*), Division (/), 
 
-Modulus/Remainder (%), Increment (++), Decrement (--)</pre>
+Modulus/Remainder (%), Increment (++), Decrement (--)
+```
 
 
-## Comparison Operators
+## 2. Comparison Operators
 Java script supports the comparison operators 
-<pre>
+```js
 Equal to (=), Identical(===), Not equal to (!=), Not Identical (!===), 
 
 Greater than (&gt;), Less than (&lt;), Greater than equal to (&gt;=), 
 
-Less than Equal (&lt;=) </pre>
+Less than Equal (&lt;=) 
+```
 
-## Logical Operators
-<pre>AND(&&), OR (||), Not (!)</pre>
+## 3. Logical Operators
+```js
+AND(&&), OR (||), Not (!)
+```
 
-## Assignment Operator
+## 4. Assignment Operator
 The assignment operator is (=) we can combine the arithmetic operators with assign operator also E.g += will first add and then assign the value.
-<pre>
+```js
 let a=10;
 a+=20;
 This will first add 20 to the value of a and then assign the whole value. 
 So the value of a= 30
-</pre>
+```
 
-## Ternary Operator
+## 5. Ternary Operator
 Using this operator we can check in line conditions. This improves the verbose and reduces the boiler plate code. Please note, if we have multiple lines of code in If or Else block then this approach can't be used. This is helpful if we have single statements within If /Else blocks.
-<pre>
+```js
 Syntax - (expression) ? value if true: value if false
-</pre>
+```
 
-<pre>
+```js
 Let's say we have to check this
 if(a>b)
 {
@@ -43,17 +47,17 @@ else
 {
     console.log('b is greater than a');
 }
-</pre>
+```
 
-<pre>
+```js
 The same thing can be easily done using ternary operator
 
 (a>b) ? console.log('a is greater than b') : console.log('b is greater than a');
-</pre>
+```
 
-## Difference between == and ===
+## 6. Difference between == and ===
 == means equal and returns true if values match however === means identical and will return true only if values & data types both match.
-<pre>
+```js
 function equal()
 {
    let a=10;
@@ -81,5 +85,5 @@ function identical()
 }
 equal();
 identical();
-</pre>
+```
 So you will see it will print equals and not identical because even though the values are same, one is number and another one is string data type.
