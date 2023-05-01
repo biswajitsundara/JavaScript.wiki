@@ -130,59 +130,58 @@ flg= typeof arr[1];
 console.log("arr[0] is of type= "+flg); //This will return number
 ```
 
-## Array concatenation
+## 6. Array concatenation
 We can merge multiple arrays and create one array.
 
-<pre>
+```js
  let stars=["Ayushman","Akshay","Ranveer"];
  let actors=["Paresh","Anupam","Nasir"];
  let actress=["Kareena","Priyanka","Aishwarya"];
 
  let starcast= stars.concat(actors,actress);
- for(i=0;i&lt;starcast.length;i++)
+ for(i=0;i<starcast.length;i++)
  console.log(starcast[i]);
-</pre>
+```
 
-## Array Entries
+## 7. Array Entries
 Create an Array Iterator object, and create a loop that iterates each key/value pair
-<pre>
+```js
 let brands=["adidas","Rebok","Puma"];
 let itr=brands.entries();
 for(let ele of itr)
 console.log(ele);
-
 ------------------------
 OUTPUT
 [ 0, 'adidas' ]
 [ 1, 'Rebok' ]
 [ 2, 'Puma' ]
-</pre>
+```
 
 
-## Array Includes
+## 8. Array Includes
 The `includes()` method checks whether the elemenet exists in the array or not. It returns true if an array contains the element, otherwise false.
-<pre>
+```js
 let pandavas=["Yudhistir","Bhima","Arjuna","Nakul","Sahdev"];
 let flag= pandavas.includes("Arjuna");
 console.log("Arjuna is a pandav " +flag);
 
 flag= pandavas.includes("Duryodhana");
 console.log("Duryodhana is a pandav " +flag);
-</pre>
+```
 
-## Index Of
+## 9. Index Of
 The `indexOf()` method is used to search the position of a particular element in a given array. The index of first element is always start with zero. Returns -1 if the element is not found. If there are multiple matching elements, it returns the first element that's found. You can use `lastIndexOf()` method if you want to get the last matching element.
-<pre>
+```js
 let nonveg=["checken","fish", "prawn"];
 let index=nonveg.indexOf("fish");
 console.log("Index of fish "+index);
 
 index=nonveg.indexOf("crab");
 console.log("Index of crab "+index);
-</pre>
+```
 
-## Object Array
-<pre>
+## 10. Object Array
+```js
 const persons = [
     {
         name:"Alex",
@@ -194,8 +193,8 @@ const persons = [
     }
 ];
 
-for (let i=0;i&lt;persons.length;i++){
+for (let i=0;i<persons.length;i++){
     console.log(persons[i].name);
     console.log(persons[i].age);
 }
-</pre>
+```
