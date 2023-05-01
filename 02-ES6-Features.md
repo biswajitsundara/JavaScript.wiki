@@ -246,11 +246,30 @@ const users = [
   console.log(index); // Output: 1
 ```
 
+### 13. New Global Methods
+ES6 introduced several new global methods that can be used in JavaScript
+* Like Object.assign(), Array.prototype.fill(), Array.prototype.find() etc
+* Some number methods like Number.isNaN(), Number.isFinite()
+
+## 14. New Number Properties
+* Number.EPSILON: It represents the difference between 1 and the smallest representable number greater than 1. Its value is approximately 2.220446049250313e-16.
+* Number.MAX_SAFE_INTEGER: It represents the maximum safe integer that can be represented in JavaScript, which is 2^53 - 1, or 9007199254740991.
+* Number.MIN_SAFE_INTEGER: It represents the minimum safe integer that can be represented in JavaScript, which is -(2^53 - 1), or -9007199254740991.
+* Number.isInteger(): It determines whether a given value is an integer or not. If the value is an integer, it returns true, otherwise it returns false.
+* Number.isSafeInteger(): It determines whether a given value is a safe integer or not. If the value is a safe integer, it returns true, otherwise it returns false.
+```js
+console.log(Number.EPSILON); // 2.220446049250313e-16
+console.log(Number.MAX_SAFE_INTEGER); // 9007199254740991
+console.log(Number.MIN_SAFE_INTEGER); // -9007199254740991
+console.log(Number.isInteger(5)); // true
+console.log(Number.isInteger(5.5)); // false
+console.log(Number.isSafeInteger(9007199254740991)); // true
+console.log(Number.isSafeInteger(9007199254740992)); // false
+```
+### 15. Map & Set collections
+In ES6, two new built-in collection types were added to JavaScript, the Map and the Set.
 
 ### 12. Other features
   * JavaScript For/of
   * JavaScript Symbol
-  * Map & Set collections
-  * New Number Properties
-  * New Number Methods
-  * New Global Methods
+  * 
