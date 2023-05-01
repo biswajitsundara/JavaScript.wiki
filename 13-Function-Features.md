@@ -1,8 +1,10 @@
-## Default parameters
-in Java Script we will have to provide all the arguments/parameters while calling the function. The missing values are assigned with `undefined`. If we use in any calculation then its going to end up with `NaN` etc. 
+## 1. Default parameters
+* In Java Script we will have to provide all the arguments/parameters while calling the function. 
+* The missing values are assigned with `undefined`. 
+* If we use in any calculation then its going to end up with `NaN` etc. 
 
-<b>Without default parameter</b>
-<pre>
+#### Without default parameter
+```js
 const annualSalary = (sal,bonus) =>{
    return sal+bonus;
 }
@@ -11,23 +13,34 @@ const annualSalary = (sal,bonus) =>{
 
 //This will work fine
 console.log(annualSalary(2000,500));
-</pre>
-<b>With default parameter</b>
-<pre>
+```
+
+#### With default parameter
+```js
 const annualSalary = (sal,bonus=0) =>{
     return sal+bonus;
  }
  console.log(annualSalary(2000));
  console.log(annualSalary(2000,500));
-</pre>
-<b>With default object parameter</b>
-<pre>
-const annualSalary = (sal,bonus={
-    teamBonus: 0,
-    employeeBonus: 0
-}) =>{
-    return sal+bonus.teamBonus+bonus.employeeBonus;
- }
+```
 
- console.log(22000,{teamBonus:1000,employeeBonus:200});
-</pre>
+#### With default object parameter
+```js
+const annualSalary = (sal,bonus = {teamBonus: 0,employeeBonus: 0}) => {
+  return sal + bonus.teamBonus + bonus.employeeBonus;
+};
+
+console.log(22000, { teamBonus: 1000, employeeBonus: 200 });
+```
+
+## 2. Default parameter
+A way to capture any remaining arguments in a function call and pass them to an array.
+
+```js
+function greet(name = 'World') {
+  console.log(`Hello, ${name}!`);
+}
+
+greet(); // Output: "Hello, World!"
+greet('John'); // Output: "Hello, John!"
+```
