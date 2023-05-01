@@ -1,4 +1,7 @@
-Usually the statements execute one after another however using control flow statements we can control which statements to execute, how many times etc.
+Usually the statements execute one after another 
+* However using control flow statements / control structures we can control which statements to execute
+* how many times to execute etc.
+
 ## 1. If
 If the condition is `true ` then the if block gets executed.
 ```js
