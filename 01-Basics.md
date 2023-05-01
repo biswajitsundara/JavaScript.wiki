@@ -36,25 +36,3 @@ To run the java script files use command `node filename.js`
 * If we miss to add it, then the compiler adds it by itself 
 * However some times it will cause issues
 * so its always a best practice to close each and every statements using semicolon at the end.
-
-## ES6
-Ecma Script is the organization that standardizes Java Script. 
-* On 2015 it released a new version with lot of good features, that is called ES6. 
-* Earlier version was ES5. Below are the features in ES6 which were not available in ES5
-
-   * The let keyword
-   * The const keyword
-   * JavaScript Arrow Functions
-   * JavaScript For/of
-   * JavaScript Classes
-   * JavaScript Promises
-   * JavaScript Symbol
-   * Default Parameters
-   * Function Rest Parameter
-   * Map & Set collections
-  * Array.find()
-  * Array.findIndex()
-  * New Number Properties
-  * New Number Methods
-  * New Global Methods
-  * JavaScript Modules
