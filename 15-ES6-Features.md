@@ -222,20 +222,11 @@ logger('Hello World'); // Output: [LOG] Hello World
 ```
 
 ### 12. Array Find
-Array.find() and Array.findIndex() are two methods added to arrays in ES6 
-* This allows you to search for an element within an array based on a given criteria.
+Array.find() and Array.findIndex() are introduced in ES6 and helps to search for an element based on a criteria.
 ```js
-const users = [
-  { id: 1, name: "Alice" },
-  { id: 2, name: "Bob" },
-  { id: 3, name: "Charlie" },
-];
-
-  const user = users.find((user) => user.id === 2);
-  console.log(user); // Output: { id: 2, name: 'Bob' }
-
-  const index = users.findIndex((user) => user.id === 2);
-  console.log(index); // Output: 1
+const fruits = ['Apple', 'Mango', 'Grapes'];
+const index = fruits.findIndex((fruit)=> fruit==='Mango');
+console.log(index);
 ```
 
 
@@ -250,8 +241,7 @@ mySet.add('apple');
 ```
 
 ### 14. JavaScript For..of
-for...of is a new loop statement introduced in ES6 
-* It simplifies iterating over iterable objects such as arrays, strings, maps, sets, etc.
+This loop statement introduced in ES6 and simplifies iterating over objects such as arrays, strings, maps, sets, etc.
 ```js
 const myArray = ['apple', 'banana', 'orange'];
 
@@ -281,7 +271,7 @@ ES6 introduced several new global methods that can be used in JavaScript
 * Like Object.assign(), Array.prototype.fill(), Array.prototype.find() etc
 * Some number methods like Number.isNaN(), Number.isFinite()
 
-## 17. New Number Properties
+### 17. New Number Properties
 * ES6 has new number methods `Number.EPSILON`, `Number.MAX_SAFE_INTEGER`, `Number.MIN_SAFE_INTEGER`
 * `Number.isInteger()`, `Number.isSafeInteger()`
 ```js
