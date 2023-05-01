@@ -1,18 +1,18 @@
 JavaScript variables are containers for storing data values.
 
-## Naming Conventions
+## 1. Naming Conventions
 * Name must start with a letter (a to z or A to Z), underscore( _ ), or dollar( $ ) sign.
 * After first letter we can use digits (0 to 9), for example `num1`
 * JavaScript variables are case sensitive, for example `x` and `X` are different variables.
 
-## Variable Declaration
+## 2. Variable Declaration
 * Variables can be declared using let, const, var
 * Now days `var` is not used and mostly `let` & `const` are used.
 * We don't have to specify the data type while declaring the variables.
 * We can assign any value to the variables, means `let x` can be assigned `string` or `number` etc.
 
 
-## Constants
+## 3. Constants
 The value is assigned once and can't be changed.
 
 ```js
@@ -31,7 +31,7 @@ const z=10;
 console.log(z)
 ```
 
-## Var (problem with var)
+## 4. Var (problem with var)
 var is not scoped to block. It can be either global scoped or function scoped. 
 ```js
 //This will print the value of i as 10
@@ -49,7 +49,7 @@ for(let i = 0; i < 10; i++){
 console.log(i);
 ```
 
-## Difference between var & let
+## 5. Difference between var & let
 One major difference is `let ` variables can't be redeclared in the same scope, however `var` variables can be redeclared.
 ```js
 //This will throw error
@@ -73,14 +73,14 @@ function fun1(){
 fun1()
 ```
 
-## Difference between let, const, var
+## 6. Difference between let, const, var
 * var declarations are globally scoped or function scoped while let and const are block scoped.
 * var variables can be updated and re-declared within its scope; let variables can be updated but not re-declared; const variables can neither be updated nor re-declared.
 * They are all hoisted to the top of their scope. But while var variables are initialized with undefined, let and const variables are not initialized.
 * While var and let can be declared without being initialized, const must be initialized during declaration.
 
 
-## Variable Scope
+## 7. Variable Scope
 If anything is declared outside of the function, that becomes global variable and can be used by all the functions, however if anything is declared within a function /block then the scope of the variables are limited to the function/ block.
 ```js
 let x=10;
@@ -105,7 +105,7 @@ one();
 two();
 ```
 
-## Value Assignment
+## 8. Value Assignment
 ```js
 //We can declare the variables first and then assign the values
 let a;
