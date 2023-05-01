@@ -15,7 +15,7 @@ JavaScript variables are containers for storing data values.
 ## Constants
 The value is assigned once and can't be changed.
 
-<pre>
+```js
 //This will throw error as the value of constant can't be changed.
 const x=6;
 x=7;
@@ -29,29 +29,29 @@ console.log(y)
 //This will work fine.
 const z=10;
 console.log(z)
-</pre>
+```
 
 ## Var (problem with var)
 var is not scoped to block. It can be either global scoped or function scoped. 
-<pre>
+```js
 //This will print the value of i as 10
 for(var i = 0; i < 10; i++){
     console.log(i);
 }
 console.log(i);
-</pre>
+```
 However let is block scoped. so we should always prefer that.
-<pre>
+```js
 //This will throw error as there's no life of i outside of the for loop.
 for(let i = 0; i < 10; i++){
     console.log(i);
 }
 console.log(i);
-</pre>
+```
 
 ## Difference between var & let
 One major difference is `let ` variables can't be redeclared in the same scope, however `var` variables can be redeclared.
-<pre>
+```js
 //This will throw error
  let a=1;
  let a=2;
@@ -61,9 +61,9 @@ One major difference is `let ` variables can't be redeclared in the same scope, 
 var a=1;
 var a=2;
 console.log(a);
-</pre>  
+```  
 One catch is that for let variable, if we keep the scope as global and local then the variable can be redeclared as that will be considered two separate variables.
-<pre>
+```js
 //Works fine
 let a=8;
 function fun1(){
@@ -71,7 +71,7 @@ function fun1(){
    console.log(a);
 }
 fun1()
-</pre>
+```
 
 ## Difference between let, const, var
 * var declarations are globally scoped or function scoped while let and const are block scoped.
@@ -82,7 +82,7 @@ fun1()
 
 ## Variable Scope
 If anything is declared outside of the function, that becomes global variable and can be used by all the functions, however if anything is declared within a function /block then the scope of the variables are limited to the function/ block.
-<pre>
+```js
 let x=10;
 
 function one()
@@ -103,10 +103,10 @@ function two()
 
 one();
 two();
-</pre>
+```
 
 ## Value Assignment
-<pre>
+```js
 //We can declare the variables first and then assign the values
 let a;
 a=5;
@@ -126,4 +126,4 @@ c=30;
 console.log(30);
 c="Thirty";
 console.log(c);
-</pre>
+```
