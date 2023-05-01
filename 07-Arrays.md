@@ -2,7 +2,9 @@ JavaScript arrays are used to store multiple values in a single variable.
 * This can contain values of different data types however best practice is to store similar data type values.
 * Array index starts from `0` (zero)
 
-## Array Declaration
+## 1. Array Properties
+
+### Array Declaration
 We can assign the values directly to the array variable or we can first declare the array variable and later assign the values.
 * let cars = ["Saab", "Volvo", "BMW"];
 * let fruits = new Array("mango", "apple", "grape");
@@ -10,64 +12,79 @@ We can assign the values directly to the array variable or we can first declare 
 * let movies=[3];
 * Avoid using the new Array() approach as that's a bad practice.
 
-## Array Length
-<pre>
+### Array Length
+```js
 let names=["Anushka","Kareena","Katrina"]
 let len= names.length;
 console.log("Name count= "+len);
-</pre>
+```
 
-## Array Index
+### Array Index
 The array index starts from zero [ 0 ] so if it has 3 elements then the index will be 0,1,2
-<pre>
+```js
 let movies=[3];
 movies[0]="Frozen";
 movies[1]="Harry Potter";
 movies[2]="Kungfu Panda";
-for (i=0;i&lt;movies.length;i++)
+for (i=0;i<movies.length;i++)
 console.log(movies[i]);
-</pre>
+```
 
-## Array Example 1
+## 2. Creating Array
+
+### Example 1
 Create array by assigning the values and use `for loop` to traverse.
-<pre>
+```js
 let cars = ["Saab", "Volvo", "BMW"];
-for (i=0;i&lt;cars.length;i++)
+for (i=0;i<cars.length;i++)
 console.log(cars[i]);
-</pre>
+```
 
-## Array Example 2
+### Example 2
 Create array by using the `new Array()` and use `for each` loop to traverse.
-<pre>
+
+```js
 let fruits = new Array("mango", "apple", "grape");
 for (let fruit of fruits)
 console.log(fruit);
 console.log("First element="+ fruits[0]);
-</pre>
+```
 
-## Array Example 3
+### Example 3
 Create array by assigning values based on the index.
-<pre>
+```js
 let city=[];
 city[0]='Chennai';
 city[1]='Bangalore';
 city[2]='Hyderabad';
-for(i=0;i&lt;city.length;i++)
+for(i=0;i<city.length;i++)
 console.log(city[i]);
-</pre>
+```
 
 
-## Array Traversal For Each Loop
-<pre>
+## 3. Array Traversal
+
+### For Each Loop
+```js
 let tools=["Cypress","Karate","Selenium"];
 tools.forEach((tool,index)=>{
   console.log(index+'---'+tool);
 });
-</pre>
+```
+### For Of
+* for...of is a new loop statement introduced in ES6
+* It simplifies iterating over iterable objects such as arrays, strings, maps, sets, etc.
+```js
+const myArray = ['apple', 'banana', 'orange'];
 
-## Dynamic Array with Push/Pop
+for (const element of myArray) {
+  console.log(element);
+}
+```
+
+## 4. Dynamic Array with Push/Pop
 We can first declare the array and then insert the values using `push()` and remove element using `pop()`
-<pre>
+```js
 const fruits = [];
 
 fruits.push("Apple");
@@ -84,10 +101,10 @@ fruits.pop();
 for(let fruit of fruits){
     console.log(fruit);
 }
-</pre>
+```
 
-## Check if Array
-<pre>
+## 5. Check if Array
+```js
 let x=5;
 let flag= Array.isArray(city);
 console.log("city is an array= " + flag);    //This will return true
@@ -97,10 +114,11 @@ console.log("x is an array= " +flag);        //This will return false
 
 flag= fruits instanceof Array;  
 console.log("fruits is an array= " +flag);   //This will return true
-</pre>
+```
 
-## Array Element Data Type
-<pre>
+**Array Element Data Type**
+
+```js
 let arr=[];
 arr[0]="Biswajit";
 arr[1]=10;
@@ -110,7 +128,7 @@ console.log("arr[0] is of type= "+flg);  //This will return string
 
 flg= typeof arr[1];
 console.log("arr[0] is of type= "+flg); //This will return number
-</pre>
+```
 
 ## Array concatenation
 We can merge multiple arrays and create one array.
@@ -140,53 +158,6 @@ OUTPUT
 [ 2, 'Puma' ]
 </pre>
 
-## Array Filtering
-The `filter()` method filters and extracts the element(s) of an array satisfying the provided condition. It doesn't change the original array.
-<pre>
-let status=["Completed", "InProgress","Ordered","Completed","Ordered"];
-let val="Completed";
-let filtered=status.filter(function(item){
-       if(val===item)
-       return val;
- });
-
-console.log(filtered);
-console.log(filtered[0]);
-</pre>
-
-## Array Map
-The `map()` method will transform the array 
-<pre>
-let transformArray = [1,2,3,4].map((n)=>{
-    return n*n;
-})
-console.log(transformArray);
-</pre>
-Get the full name from the first and last names using map concept.
-<pre>
-let persons = [
-    {firstname : "Malcom", lastname: "Reynolds"},
-    {firstname : "Kaylee", lastname: "Frye"},
-    {firstname : "Jayne", lastname: "Cobb"}
-  ];
-
-function getFullName(item) {
-    let fullname = [item.firstname,item.lastname].join(" ");
-    return fullname;
-}
-    
-let fullnames= persons.map(getFullName);
-console.log(fullnames);
-</pre>
-
-## Array Reduce
-Let's say we have an array of amounts and want to add them all up.
-<pre>
-const euros = [29.76, 41.85, 46.5];
-const sum = euros.reduce((total, amount) => total + amount); 
-console.log(sum); 
-</pre>
-This will print 118.11
 
 ## Array Includes
 The `includes()` method checks whether the elemenet exists in the array or not. It returns true if an array contains the element, otherwise false.
