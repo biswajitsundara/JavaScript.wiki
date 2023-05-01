@@ -229,13 +229,28 @@ import logger from './logger';
 logger('Hello World'); // Output: [LOG] Hello World
 ```
 
+### 13. Array Find
+Array.find() and Array.findIndex() are two methods added to arrays in ES6 
+* This allows you to search for an element within an array based on a given criteria.
+```js
+const users = [
+  { id: 1, name: "Alice" },
+  { id: 2, name: "Bob" },
+  { id: 3, name: "Charlie" },
+];
+
+  const user = users.find((user) => user.id === 2);
+  console.log(user); // Output: { id: 2, name: 'Bob' }
+
+  const index = users.findIndex((user) => user.id === 2);
+  console.log(index); // Output: 1
+```
+
 
 ### 12. Other features
   * JavaScript For/of
   * JavaScript Symbol
   * Map & Set collections
-  * Array.find()
-  * Array.findIndex()
   * New Number Properties
   * New Number Methods
   * New Global Methods
