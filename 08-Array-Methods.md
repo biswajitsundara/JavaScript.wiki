@@ -170,3 +170,7 @@ const sortedFruits = fruits.slice().sort();
 console.log(sortedFruits); // ["apple", "banana", "mango", "orange"]
 console.log(fruits); // ["banana", "orange", "apple", "mango"]
 ```
+* We can also use localCompare for comparing
+```js
+const sortedFruits = fruits.slice().sort((a, b) => b.localeCompare(a));
+```
