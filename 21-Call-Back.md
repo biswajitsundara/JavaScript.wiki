@@ -54,3 +54,29 @@ myCalculator(5, 5, (result)=>{
     console.log(result)
 });
 ```
+
+## 4. Callback with Asynchronous call
+* The below code simulates a API call where the data is fetched with a delay of 2 seconds
+* And then the callback function is called.
+```js
+function fetchData(url, callback) {
+    setTimeout(function() {
+      let data = { message: 'Data retrieved successfully' };
+      callback(null, data);
+    }, 2000); 
+  }
+  
+  function processData(error, data) {
+    if (error) {
+      console.error('Error:', error);
+    } else {
+      console.log('Data:', data);
+    }
+  }
+  
+ fetchData('https://api.example.com/data', processData);
+```
+* This demonstrates how callback functions help solve the asynchronous nature of the API request. 
+* Instead of blocking and waiting for the response, the code continues to execute, allowing other tasks to run. 
+* Once the data is ready, the callback function is called, and the appropriate action can be taken. 
+* This approach enables non-blocking and efficient execution of code in JavaScript.
