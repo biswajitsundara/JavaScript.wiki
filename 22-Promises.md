@@ -124,14 +124,18 @@ fetchData()
    })
 ```
 
-## Promise All
-Let’s say we want many promises to execute in parallel and wait until all of them are ready. For instance, download several URLs in parallel and process the content once they are all done.
+## 4. Promise All
+* Let’s say we want many promises to execute in parallel and wait until all of them are ready. 
+* For instance, download several URLs in parallel and process the content once they are all done.
 
 <b>Syntax:</b> let promise = Promise.all([...promises...]);
 
-Promise.all takes an array of promises and returns a new promise. The new promise resolves when all listed promises are settled, and the array of their results becomes its result.
+* Promise.all takes an array of promises and returns a new promise. 
+* The new promise resolves when all listed promises are settled, and the array of their results becomes its result.
+* If we reduce the time out in the reject block in any one of the promises, 
+* it will fail the entire thing and the `promise.all` will return the error object
 
-<pre>
+```js
 const promiseNames = new Promise((resolve,reject) =>{
     setTimeout(()=>{
        resolve(["Kangna","Kapil","Kajol"]);
@@ -159,7 +163,7 @@ Promise.all([promiseNames,promiseSurnames]).then((data)=>{
 
    //Use destructuring
    const [names, surnames] = data;
-   for (let i=0;i&lt;names.length; i++){
+   for (let i=0;i<names.length; i++){
       const name = names[i];
       const surname = surnames[i]; 
       console.log(`${name} ${surname}`);
@@ -167,12 +171,12 @@ Promise.all([promiseNames,promiseSurnames]).then((data)=>{
 }).catch((error)=>{
     console.log(error);
 })
-</pre>
-If we reduce the time out in the reject block in any one of the promises, it will fail the entire thing and the promise.all will return the error object
+```
 
-## Then
-To make the calls sequential we can do method chaining and using `then` we can extract values from promises. Look at the example below.
-<pre>
+
+## 5. Then
+* To make the calls sequential we can do method chaining and using `then` we can extract values from promises. 
+```js
 const getRandomUsers = ((numberOfUsers)=>{
     const fetchUsers = fetch(`https://randomuser.me/api/?results=${numberOfUsers}`);
     console.log(fetchUsers);
@@ -190,4 +194,4 @@ const getRandomUsers = ((numberOfUsers)=>{
 })
 
 getRandomUsers(5);
-</pre> 
+```
