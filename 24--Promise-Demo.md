@@ -1,7 +1,7 @@
 Lets look into the problem without promise and how can we solve it using promise handling.
 
-## The Problem
-<pre>
+## 1. The Problem
+```js
 const fetchUser = () => {
     setTimeout(() => {
         username = "Biswajit";
@@ -25,10 +25,10 @@ fetchRole(user);
 ------------ OUTPUT ------------------
 User role is undefined
 User name is Biswajit
-</pre>
+```
 
-## Solution (Promises)
-<pre>
+## 2. Solution (Promises)
+```js
 const fetchUser = () => {
 
     return new Promise((resolve, reject) => {
@@ -63,10 +63,10 @@ fetchUser().then((data) => {
 --------------- OUTPUT ------------------
 User name is Biswajit
 User role is admin
-</pre>
+```
 
-## Solution (async/await)
-<pre>
+## 3. Solution (async/await)
+```js
 const fetchUser = async () => {
 
     const uname = new Promise((resolve, reject) => {
@@ -111,4 +111,4 @@ app();
 ------------------ OUTPUT -----------------
 User name is Biswajit
 User role is admin
-</pre>
+```
