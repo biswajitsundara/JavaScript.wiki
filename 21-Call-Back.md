@@ -80,3 +80,46 @@ function fetchData(url, callback) {
 * Instead of blocking and waiting for the response, the code continues to execute, allowing other tasks to run. 
 * Once the data is ready, the callback function is called, and the appropriate action can be taken. 
 * This approach enables non-blocking and efficient execution of code in JavaScript.
+
+## 5. Callback Hell
+* Callback hell, also known as the `pyramid of doom,` is a situation that arises 
+* when multiple asynchronous operations are nested within each other using callback functions. 
+* This can result in deeply nested and indented code, making it difficult to read, understand, and maintain.
+```js
+const data = ['Cheese', 'Milk', 'Butter'];
+
+function createOrder(result1, callback) {
+  setTimeout(function() {
+    callback(result1);
+  }, 1000); 
+}
+
+function showOrderSummary(result2, callback) {
+  setTimeout(function() {
+    callback(result2.sort());
+  }, 1000); 
+}
+
+function updateWallet(result3, callback) {
+  setTimeout(function() {
+    callback(result3);
+  }, 1000); 
+}
+
+createOrder(data, function(result1) {
+  console.log('Order created:', result1);
+
+  showOrderSummary(result1, function(result2) {
+    console.log('Order summary:', result2);
+
+    updateWallet(result2, function(result3) {
+      console.log('Wallet updated:', result3);
+    });
+  });
+});
+```
+* The `createOrder` function is called with the data parameter and a callback function. 
+* Inside the callback function, the `showOrderSummary` function is called with another callback function. 
+* Within that callback, the `updateWallet` function is called with a final callback function.
+* This structure represents the callback hell scenario, with multiple levels of nested callbacks. 
+* This is an anti pattern and we should use alternative approaches like Promises or async/await
