@@ -5,8 +5,8 @@ The purpose of async / await is to simplify the promise handling.
 *  await is like `yield`
 * The behavior of async / await is similar to combining generators and promises. 
 
-## Async Function
-<pre>
+## 1. Async Function
+```js
 //This function returns promise object
 async function logName(name) {
      return name;
@@ -16,11 +16,10 @@ async function logName(name) {
 logName("Biswajit").then((result) => {
      console.log(result);
 })
-</pre>
+```
 
-## Async Await
-<pre>
-
+## 2. Async Await
+```js
 async function logName(name) {
     
     const transform = new Promise((resolve, reject) =>{
@@ -37,10 +36,10 @@ async function logName(name) {
 logName("Biswajit").then((result) => {
     console.log(result);
 })
-</pre>
+```
 This will wait until the promise for transform object is fulfilled. The promise will be assigned to the result and then we are unpacking the promise object using then. 
 
-## Using Arrow Function
+## 3. Using Arrow Function
 The same example mentioned before but using arrow function.
 <pre>
 
