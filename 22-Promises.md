@@ -195,3 +195,8 @@ const getRandomUsers = ((numberOfUsers)=>{
 
 getRandomUsers(5);
 ```
+## Notes
+* A Promise can be created using the Promise constructor, which takes a function (commonly referred to as the executor function) as an argument. 
+* The executor function receives two parameters: `resolve` and `reject`. 
+* Within the executor function, we perform the asynchronous operation and use resolve to fulfill the Promise 
+* with a value or reject to reject it with an error.
