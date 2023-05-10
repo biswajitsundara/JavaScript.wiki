@@ -41,8 +41,7 @@ This will wait until the promise for transform object is fulfilled. The promise 
 
 ## 3. Using Arrow Function
 The same example mentioned before but using arrow function.
-<pre>
-
+```js
 const logName = async (name) => {
     const transform = new Promise((resolve, reject) =>{
         setTimeout(()=>resolve(name.toUpperCase()),5000);
@@ -58,12 +57,11 @@ const logName = async (name) => {
 logName("Biswajit").then((result) => {
     console.log(result);
 })
-</pre> 
+```
 
-## Error Handling
+## 4. Error Handling
 The error handling in async await is really simple. We need to use `try` `catch` blocks
-<pre>
-
+```js
 const logName = async (name) => {
 
     try{
@@ -87,11 +85,11 @@ const logName = async (name) => {
 logName("Biswajit").then((result) => {
     console.log(result);
 })
-</pre>
+```
 The promise will send reject in 1 second, so it will throw error and will be caught in the catch block.
 
-## Simple Example
-<pre>
+## 5. Simple Example
+```js
 const fun1 = ( async ()=>{
   
     const num = new Promise((resolve, reject)=>{
@@ -121,4 +119,4 @@ const fun2 = async ()=>{
 
 //Invoke the function
 fun2();
-</pre>
+```
