@@ -55,7 +55,7 @@ myCalculator(5, 5, (result)=>{
 });
 ```
 
-## 4. Callback with Asynchronous call
+## 4. Handling Asynchronous call
 * The below code simulates a API call where the data is fetched with a delay of 2 seconds
 * And then the callback function is called.
 ```js
