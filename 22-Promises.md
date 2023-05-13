@@ -195,6 +195,62 @@ const getRandomUsers = ((numberOfUsers)=>{
 
 getRandomUsers(5);
 ```
+
+## 6. Promise Chaining
+* We can do promise chaining using the `then` operator
+* While forming a promise chain make sure to return the promise like `return proceedToPayment(orderId);`
+```js
+
+const cart = ['Milk','Fruits','Veg'];
+
+const createOrder = (cart) =>{
+    const promise = new Promise((resolve)=>{
+         resolve("123");
+    })
+
+    return promise;
+}
+
+const proceedToPayment = (orderId) =>{
+  return new Promise((resolve, reject)=>{
+    if(orderId){
+        resolve("pay 500$");
+    }
+ })
+}
+
+const makePayment = (paymentInfo) =>{
+  return new Promise((resolve, reject)=>{
+    setTimeout(()=>{
+      resolve("Payment Successful");
+    },2000);
+ })
+}
+
+createOrder(cart)
+      .then((orderId)=>{
+      console.log(orderId);
+      return orderId;    
+    })
+    .then((orderId)=>{
+      return proceedToPayment(orderId);
+    })
+    .then((paymentInfo)=>{
+      return makePayment(paymentInfo);
+    })
+    .then((paymentStatus)=>{
+       console.log(paymentStatus);
+    })
+    .catch((error)=>{
+      console.log(error);
+    })
+```
+* To handle the errors we have `catch` method. 
+* If we write it at the last then if any of the method fails in the chain it will abort
+* If we want to handle the error for a specific method, have it just after the `then` block
+* We can have the `catch` block after every `then` block also in the chain.
+
+
 ## Notes
 * A Promise can be created using the Promise constructor, which takes a function (commonly referred to as the executor function) as an argument. 
 * The executor function receives two parameters: `resolve` and `reject`. 
