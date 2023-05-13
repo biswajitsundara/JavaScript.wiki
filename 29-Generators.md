@@ -1,13 +1,18 @@
-Generator is simply a function that can be `paused`. In other words a function that returns an object on which we can call `next()`. Every invocation of next() will return an object of shape `{ value: Any, done: true|false}`
+Generator is simply a function that can be `paused`. 
+* In other words a function that returns an object on which we can call `next()`. 
+* Every invocation of next() will return an object of shape `{ value: Any, done: true|false}`
 
-## Syntax
-<pre>
+<b>Syntax</b>
+```js
 function* name(){
    const variable = yield value;
 }
-</pre>
-## Example 1
-<pre>
+```
+## 1. Basic Example
+* We will notice, its returning object each time next() is called. 
+* And the Object is having two properties: value & true | false. 
+* The last line prints true, because that time the function has completed generating values and there is nothing more to return.
+```js
 const getNumbers = function* (){
     yield 1;
     yield "hello";
@@ -29,21 +34,21 @@ console.log(numberGen.next());
 { value: 'true', done: false }
 { value: { name: 'Biswajit' }, done: false }
 { value: undefined, done: true }
-</pre>
-We will notice, its returning object each time next() is called. And the Object is having two properties: value & true | false. The last line prints true, because that time the function has completed generating values and there is nothing more to return.
+```
 
-## Example 2
+
+## 2. Accessing the values
 We can directly access the values this way.
-<pre>
+```js
 console.log(numberGen.next().value);
 console.log(numberGen.next().value);
 console.log(numberGen.next().value);
 console.log(JSON.stringify(numberGen.next().value));
 console.log(numberGen.next().value);
-</pre>
+```
 
-## Example 3
-<pre>
+## 3. Running through loops
+```js
 const getNumbers = function* (numbers){
     for(let i=0;i<numbers.length;i++){
          yield numbers[i];
@@ -71,14 +76,14 @@ const interval = setInterval(()=>{
 4
 5
 This generator is done
-</pre>
+```
 
-## Generator & Promises 
+## 4. Generator & Promises 
 This will make codes more cleaner and easy to debug. 
 
-<b>Without Generator</b>
+<b>A. Without Generator</b>
 <br>Problems with this approach is look at the layers. If we have to catch errors then we will have to write catch block for all the promises which will make it more ugly.
-<pre>
+```js
 const getRandomUsers = ((numberOfUsers)=>{
     const fetchUsers = fetch(`https://randomuser.me/api/?results=${numberOfUsers}`);
     console.log(fetchUsers);
@@ -96,11 +101,11 @@ const getRandomUsers = ((numberOfUsers)=>{
 })
 
 getRandomUsers(5);
-</pre>
+```
 
-<b>Coroutine</b>
+<b>B. Coroutine</b>
 <br>For this we will have to install 'bluebird' library. Here we are using promises and generators together and it makes the code much cleaner and to debug easily.
-<pre>
+```js
 import { coroutine as co } from 'bluebird';
 
 const getRandomUsers = co(function* (numberOfUsers) {
@@ -117,4 +122,4 @@ getRandomUsers(10).then((randomusers) => {
 }).catch((err)=>{
     console.log(err);
 })
-</pre>
+```
