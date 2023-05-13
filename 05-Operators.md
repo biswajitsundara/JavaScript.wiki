@@ -12,9 +12,9 @@ Java script supports the comparison operators
 ```js
 Equal to (=), Identical(===), Not equal to (!=), Not Identical (!===), 
 
-Greater than (&gt;), Less than (&lt;), Greater than equal to (&gt;=), 
+Greater than (>), Less than (<), Greater than equal to (>=), 
 
-Less than Equal (&lt;=) 
+Less than Equal (<=) 
 ```
 
 ## 3. Logical Operators
@@ -87,3 +87,11 @@ equal();
 identical();
 ```
 So you will see it will print equals and not identical because even though the values are same, one is number and another one is string data type.
+
+## 7. Comparing Strings
+```js
+const a = "apple";
+const b = "banana";
+console.log(a < b); // true
+console.log(b < a); // false
+```
