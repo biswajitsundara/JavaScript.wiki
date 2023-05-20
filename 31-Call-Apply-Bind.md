@@ -51,6 +51,19 @@ greet.apply(person, args);  // Output: Hello John!
 * Syntax `greet.call(person, ...args);`
 * The choice between call or apply depends on whether you have the arguments as separate values or an array-like object.
 
+## 3. Bind
+* The bind method is a built-in function that allows to create a new function 
+* with a specific execution context (this) permanently bound to it. 
+* call and apply invoke the same function immediately, 
+* However bind returns a new function that can be invoked later with the specified this value.
+* Syntax - `functionName.bind(thisArg, arg1, arg2, ...)`
+* `functionName` The name of the function we want to bind the context to.
+* `thisArg`: The value to be bound as the this parameter within the function.
+* `arg1, arg2, ...`: Optional arguments to be partially applied to the function.
+* When we use bind, it creates a new function that, when invoked, will have the specified this value 
+* and, if provided, partially applied arguments. The original function remains unchanged.
+
+
 ## Notes
 * The call, apply and bind methods provide control over the execution context of a function 
 * and enable borrowing or manipulating functions in different ways.
