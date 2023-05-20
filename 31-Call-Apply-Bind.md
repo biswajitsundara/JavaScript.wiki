@@ -62,6 +62,17 @@ greet.apply(person, args);  // Output: Hello John!
 * `arg1, arg2, ...`: Optional arguments to be partially applied to the function.
 * When we use bind, it creates a new function that, when invoked, will have the specified this value 
 * and, if provided, partially applied arguments. The original function remains unchanged.
+```js
+const person = {
+  name: 'John',
+  sayHello: function() {
+    console.log(`Hello, ${this.name}!`);
+  }
+};
+
+const boundFunction = person.sayHello.bind(person);
+boundFunction();  // Output: Hello, John!
+```
 
 
 ## Notes
