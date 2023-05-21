@@ -1,0 +1,38 @@
+* Hoisting means we can use the variables, methods before declaring them.
+* It means no matter where the functions or variables are declared
+* They are moved to the top of their scope regardless of their scope is local or global.
+* However, it's important to note that only the declarations are hoisted, not the initializations or assignments.
+
+## 1. No Hoisting
+This is how we usually code, declare the variables/functions first and then invoke them.
+
+```js
+var x=7;
+function getName(){
+    console.log("Biswajit");
+}
+
+getName();
+console.log(x); //Output - Biswajit, 7
+```
+
+## 2. Variable Hoisting
+* Even though x is accessed before it is declared and assigned a value, it does not throw an error.
+* This is because during hoisting, the declaration var x is moved to the top of the scope
+* But the assignment (x = 5) remains in place. 
+* So, before the assignment, the variable has a value of undefined.
+```js
+console.log(x); // Output: undefined
+var x = 5;
+console.log(x); // Output: 5
+```
+
+## 3. Function Hoisting
+* The function greet() is called before it is defined. Due to hoisting, the function declaration is moved to the top, 
+* allowing it to be called successfully.
+```js
+greet(); // Output: "Hello, World!"
+function greet() {
+  console.log("Hello, World!");
+}
+```
