@@ -61,3 +61,5 @@ function outerFunction(x) {
 const closure = outerFunction(10);
 console.log(closure()); // outputs 10
 ```
+* Closures are useful because they allow inner functions to retain access to the variables and parameters of the outer function, even after the outer function has completed execution.
+* This can be useful for creating functions that need to access and manipulate variables that are defined in a higher scope.
