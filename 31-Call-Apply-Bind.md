@@ -73,6 +73,22 @@ const person = {
 const boundFunction = person.sayHello.bind(person);
 boundFunction();  // Output: Hello, John!
 ```
+* By using bind, we create a new function `boundFunction` that has the person object as the context. 
+* When we invoke `boundFunction`, it executes the `sayHello` method with the `this` value set to person.
+* We can also `partially` apply arguments using bind.
+```js
+function multiply(a, b) {
+  return a * b;
+}
+
+const double = multiply.bind(null, 2);
+console.log(double(5));  // Output: 10
+```
+* With null is set for thisArg as it's not applicable, and value =2 we create a new function `double`
+* The double function then takes a parameter and returns multiplied by 2
+* The bind method is used when we need fixed execution context or partially apply arguments to a function, 
+* making it more reusable or convenient for later invocations.
+* The bind method creates a new function, and the original function remains unmodified.
 
 
 ## Notes
