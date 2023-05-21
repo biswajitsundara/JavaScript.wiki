@@ -37,7 +37,7 @@ function greet() {
 }
 ```
 
-## Scenarios
+## 4. Scenarios
 * What happens if we try to print the function name before the declaration.
 * During memory allocation the getName will be initialized with the code of the function
 ```js
@@ -59,4 +59,13 @@ console.log(getName); // will throw error
 const getName = () =>{
     console.log("Biswajit");
 }
+```
+
+## 5. Scenarios
+* What will happen if we try to access X without declaring it.
+* This will throw an error saying X is not defined.
+* The reason is during memory allocation no space is reserved for variable X
+* So when it tries to access the value during execution it complains that X is not defined.
+```js
+console.log(x);
 ```
