@@ -36,3 +36,27 @@ function greet() {
   console.log("Hello, World!");
 }
 ```
+
+## Scenarios
+* What happens if we try to print the function name before the declaration.
+* During memory allocation the getName will be initialized with the code of the function
+```js
+console.log(getName); // output - [Function: getName]
+
+function getName(){
+    console.log("Biswajit");
+}
+```
+* What happens if we change the function to arrow function
+* This will throw an error can't invoke getName as its not defined
+* Arrow functions are treated as variables
+* During memory allocation getName will have the value undefined
+* if we change to `var` from const, it will print `undefined`
+```js
+// getName();  //will throw error
+console.log(getName); // will throw error
+
+const getName = () =>{
+    console.log("Biswajit");
+}
+```
