@@ -26,6 +26,7 @@ console.log(x); // Output: undefined
 var x = 5;
 console.log(x); // Output: 5
 ```
+* Memory allocation happens first, and during memory allocation x value was set to undefined
 
 ## 3. Function Hoisting
 * The function greet() is called before it is defined. Due to hoisting, the function declaration is moved to the top, 
@@ -36,6 +37,7 @@ function greet() {
   console.log("Hello, World!");
 }
 ```
+* During memory allocation the method was allocated the memory, so we are able to invoke it during execution.
 
 ## 4. Scenarios
 * What happens if we try to print the function name before the declaration.
