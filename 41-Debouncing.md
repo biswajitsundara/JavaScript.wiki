@@ -6,6 +6,11 @@ Debouncing is a technique to control the frequency at which a function is execut
 * preventing excessive function calls and improving performance.
 
 ## 1. API Call Example
+* The debounce function takes two arguments: the `function to be debounced` and the `delay` in milliseconds. 
+* It returns a new function that wraps the original function call. 
+* When the wrapped function is triggered, it clears any existing timeout and sets a new one. 
+* If the wrapped function is triggered repeatedly within the specified delay, the previous timeout is canceled and a new one is set. 
+* This way, the original function is only executed after the delay period of no further events firing.
 ```js
 //debounce.js
 let counter = 0;
@@ -33,3 +38,9 @@ const handleGetData = debounce(getData, 300);
 <input type="text" onkeyup="handleGetData()">
 <script src="./debounce.js"></script>
 ```
+
+## Scenarios
+* **Input Fields** - When user types in a search box, instead of firing searchEvent for every key stroke, we should debounce it and fire the searchEvent until the user pauses typing for a moment.
+* **Window Resize** - Where we want to respond to window resize event, debouncing should be used to ensure that function is executed when the user has finished resizing the window. This prevents unnecessary function calls during rapid resizing.
+* **Scrolling Events for Animations**  - When we have animations trigerred by scroll events. Debouncing should be used to ensure animation starts when the user has paused scrolling. This prevents flickering caused by frequent starts, stops.
+* **Button Click** - When we have a button and triggers an action. If we want to prevent accidental double clicks or rapid clicks. Debouncing will help to ensure function is executed once despite multiple clicks in quick succession.
