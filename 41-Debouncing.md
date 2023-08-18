@@ -39,7 +39,21 @@ const handleGetData = debounce(getData, 300);
 <script src="./debounce.js"></script>
 ```
 
-## Scenarios
+## 2. Resize Browser
+* The debounce.js is same 
+* Below is the script to be added in html file.
+```html
+//html
+<script>
+  const debouncedFunction = debounce(() => {
+     console.log("Function debounced!");
+  }, 300);
+
+window.addEventListener("resize", debouncedFunction);
+</script>
+```
+
+## 3. Scenarios
 * **Input Fields** - When user types in a search box, instead of firing searchEvent for every key stroke, we should debounce it and fire the searchEvent until the user pauses typing for a moment.
 * **Window Resize** - Where we want to respond to window resize event, debouncing should be used to ensure that function is executed when the user has finished resizing the window. This prevents unnecessary function calls during rapid resizing.
 * **Scrolling Events for Animations**  - When we have animations trigerred by scroll events. Debouncing should be used to ensure animation starts when the user has paused scrolling. This prevents flickering caused by frequent starts, stops.
