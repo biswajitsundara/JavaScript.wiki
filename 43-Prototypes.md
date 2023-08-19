@@ -34,27 +34,28 @@ Object.getPrototypeOf(user)
 ```
 
 ## 3. Object Prototype 
-* When we create an object (e.g user), its __proto__ property points to Object.prototype
+* When we create an object (e.g user), its `__proto__` property points to Object.prototype
 ```js
 user.__proto__ === Object.prototype   //returns true
 ```
-* For arrays it points to Array.prototype
-```js
-hobbies.__proto__ === Array.prototype    //returns true 
-```
+* For arrays it points to Array.prototype `hobbies.__proto__ === Array.prototype` returns true 
 * Similarly we can have `String.prototype`, `Boolean.prototype`, `Map.prototype`
-* All these are further inherited from Object.prototype
-```js
-Array.prototype.__proto__ === Object.prototype   //returns true
-```
-* So the flow goes this way
+* All these are further inherited from Object.prototype `Array.prototype.__proto__ === Object.prototype` returns true
+* For function also it works this way `Function.prototype.__proto__ === Object.prototype`
+* Object.prototype is the end of the chain, `Object.prototype__proto__` will return null.
+* All the data types in Javascript inherits from `Object`
+
+## 4. Prototype Chaining
+* We can see a chain getting formed by __proto__
+* So every variable has a link to the type prototype which further linked to Object prototype
+* Array variable --> Array prototype --> Object prototype
+* This chain is called prototype chaining. 
+* Null doesn't have any prototype which indicates the end of the chain.
 ```js
 hobbies.__proto__ === Array.prototype 
 Array.prototype.__proto__ === Object.prototype
+
+//we can say
+hobbies.__proto__.__proto__ === Object.prototype   //returns true
+hobbies.__proto__.__proto__.__proto__    //returns null
 ```
-* For function also it works this way
-```js
-Function.prototype.__proto__ === Object.prototype
-```
-* Object.prototype is the end of the chain, `Object.prototype__proto__` will return null.
-* All the data types in Javascript inherits from `Object`
