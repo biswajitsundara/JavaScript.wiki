@@ -42,3 +42,19 @@ user.__proto__ === Object.prototype   //returns true
 ```js
 hobbies.__proto__ === Array.prototype    //returns true 
 ```
+* Similarly we can have `String.prototype`, `Boolean.prototype`, `Map.prototype`
+* All these are further inherited from Object.prototype
+```js
+Array.prototype.__proto__ === Object.prototype   //returns true
+```
+* So the flow goes this way
+```js
+hobbies.__proto__ === Array.prototype 
+Array.prototype.__proto__ === Object.prototype
+```
+* For function also it works this way
+```js
+Function.prototype.__proto__ === Object.prototype
+```
+* Object.prototype is the end of the chain, `Object.prototype__proto__` will return null.
+* All the data types in Javascript inherits from `Object`
