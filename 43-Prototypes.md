@@ -22,3 +22,23 @@ function greet(){
 
 ## 2. Prototypes
 * In Javascript if we create an object or instance of a function
+* A prototype object is automatically associated with that object or instance. 
+* This prototype object is used to look up properties and methods that are not directly present on the object itself.
+* We can access the prototype object using `__proto__` or `Object.getPrototypeOf(myObj)`
+```js
+const user = {
+    name: 'Biswajit'
+}
+user.__proto__
+Object.getPrototypeOf(user)
+```
+
+## 3. Object Prototype 
+* When we create an object (e.g user), its __proto__ property points to Object.prototype
+```js
+user.__proto__ === Object.prototype   //returns true
+```
+* For arrays it points to Array.prototype
+```js
+hobbies.__proto__ === Array.prototype    //returns true 
+```
