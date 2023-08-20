@@ -26,8 +26,8 @@ user1.getDetails();
 user2.getDetails();
 
 //Print the instances
-console.log(user1);
-console.log(user2);
+console.log(user1);    //name, getDetails()
+console.log(user2);    //name, getDetails()
 ```
 
 ## Basic Example
