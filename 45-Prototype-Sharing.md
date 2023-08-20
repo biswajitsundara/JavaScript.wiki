@@ -82,6 +82,43 @@ person1.sayHello();
 person2.sayHello(); 
 ```
 
+## 4. Primitive data types
+* When we assign a primitive data like string to prototype
+* If we check the instance it will be blank, but if we try to access the value it fetches from prototype and prints.
+```js
+function User(){
+}
+
+User.prototype.name = 'Bis';
+let user1 = new User();
+let user2 = new User();
+
+console.log(user1);        //prints {}
+console.log(user1.name);   //prints Bis
+```
+* If we change the user1.name, the same name won't reflect for both instances
+```js
+user1.name='Mark';
+
+console.log(user1.name); //Mark
+console.log(user2.name); //Bis
+```
+* The reason is `user1.name` adds the name attribute to `user1` and user2 still refers to the prototype
+* So never use primitive data types in prototypes use only methods.
+
+## 5. Adding Custom methods
+We know array has methods like push, pop etc.
+* Can we add a custom method to the arrays in our project
+```js
+const fruits = ['mango','apple','banana'];
+
+Array.prototype.customMethod = function(){
+    console.log('hey..custom method');
+}
+
+fruits.customMethod();
+``` 
+
 ## Summary
 * Modern JavaScript introduced the class syntax and the extends keyword, 
 * which provide a more structured and familiar way to work with inheritance. 
