@@ -51,3 +51,6 @@ Samsung.prototype = new Phone();
 const samsungGalaxy = new Samsung();
 console.log(samsungGalaxy.getModelNumber());
 ```
+* While executing `samsungGalaxy.getModelNumber()` javascript checks if the methos is available in the function
+* If it doesn't find, it goes one level up to the proto type of the Samsung function
+* And it keeps going until it finds the method or null (the proto type of Ovject)
