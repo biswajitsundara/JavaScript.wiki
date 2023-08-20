@@ -4,6 +4,32 @@ We can share properties and methods among objects using prototype inheritance.
 * This promotes code reusability and efficient memory usage
 * as the shared properties and methods are stored in memory only once, rather than for each instance.
 
+## The Problem
+* When we create instance of the function using constructor
+* it will have it's own copy of the properties/methods
+* This is a wastage of the memory.
+```js
+//Constructor function
+function User(name){
+    this.name = name;
+    this.getDetails = function(){
+        console.log(this.name);
+    }
+}
+
+// Instance of the functions
+let user1 = new User('Mark');
+let user2 = new User('Bis');
+
+//Accessing the method
+user1.getDetails();
+user2.getDetails();
+
+//Print the instances
+console.log(user1);
+console.log(user2);
+```
+
 ## Basic Example
 * We are sharing the `sayHello` method among all instances of the Person constructor without duplicating it for each instance. 
 * The sayHello method is stored in the prototype and is accessible to all Person objects.
