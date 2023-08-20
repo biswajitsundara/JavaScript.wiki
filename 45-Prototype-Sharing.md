@@ -4,7 +4,7 @@ We can share properties and methods among objects using prototype inheritance.
 * This promotes code reusability and efficient memory usage
 * as the shared properties and methods are stored in memory only once, rather than for each instance.
 
-## The Problem
+## 1. The Problem
 * When we create instance of the function using constructor
 * it will have it's own copy of the properties/methods
 * This is a wastage of the memory.
@@ -30,7 +30,33 @@ console.log(user1);    //name, getDetails()
 console.log(user2);    //name, getDetails()
 ```
 
-## Basic Example
+## 2. The solution
+If we bind the `getDetails` to `user.prototype` then it will be shared across instances
+* We will observe when we print instances user1, user2 it only prints the name. the getDetails is not attached to it
+```js
+function User(name){
+    this.name = name;
+}
+
+User.prototype.getDetails = function(){
+    console.log(this.name);
+}
+
+let user1 = new User('Mark');
+let user2 = new User('Bis');
+
+user1.getDetails();
+user2.getDetails();
+
+console.log(user1);  //{name: 'Mark}
+console.log(user2);  //{name: 'Bis'}
+```
+* `user1.__proto__` & `user2.__proto__` will have getDetails & constuctor function
+* `user1.__proto__ === user2.__proto__` returns true
+* Basically `User.prototype` has the getDetails method and the user1 & user2 proto types inherit the method.
+
+
+## 3. Another Example
 * We are sharing the `sayHello` method among all instances of the Person constructor without duplicating it for each instance. 
 * The sayHello method is stored in the prototype and is accessible to all Person objects.
 * Prototype inheritance allows you to modify shared methods or add new ones dynamically. 
