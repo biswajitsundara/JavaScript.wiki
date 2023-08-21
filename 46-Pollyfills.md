@@ -30,4 +30,44 @@ if (!String.prototype.startsWith) {
 ```
 * Similarly we can implement for `Array.prototype.includes` also
 
-## 
+## Polyfill the bind method
+Before creating polyfill, let's see how a traditional bind method works.
+
+**Default bind method**
+
+```js
+const name = {
+  firstname: "Biswajit",
+  lastName: "Sundara",
+};
+
+const printName = function () {
+  console.log(this.firstname + " " + this.lastName);
+};
+
+const printMyname = printName.bind(name);
+printMyname();   //prints Biswajit Sundara
+```
+**Polyfill**
+* Every function in JS has access to `bind` method, so our function `mybind` also should be available.(add to prototype)
+* bind returns a function so lets return a function
+```js
+const name = {
+  firstname: "Biswajit",
+  lastName: "Sundara",
+};
+
+Function.prototype.mybind = function (...args) {
+  let obj = this;
+  return function () {
+    obj.call(args[0]);
+  };
+};
+
+const printName = function () {
+  console.log(this.firstname + " " + this.lastName);
+};
+
+const printMyname = printName.mybind(name);
+printMyname();
+```
