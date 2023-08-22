@@ -69,3 +69,35 @@ document.querySelector("#categories").addEventListener("click", (e) => {
 </div>
 <script src="./solution/script.js"></script>
 ```
+
+## 3. Form Example
+Let's say we have few text boxes where we want to transform the data to uppercase
+* Then instead of attaching bunch of event listeners to the individual text boxes
+* We can add a property where we need uppercase and handle the transformation at the parent level.
+```js
+//script.js
+document.querySelector("#form").addEventListener("keyup", (e) => {
+  if (e.target.dataset.uppercase !=undefined) {
+    e.target.value = e.target.value.toUpperCase();
+  }
+});
+```
+```
+//index.html
+<div id="form">
+  <input type="text" id="name" data-uppercase>
+  <input type="text" id="pan" data-uppercase>
+  <input type="text" id="mobile">
+</div>
+<script src="./script.js"></script>
+```
+
+## 4. Benefits (pros)
+* Memory consumption will be less as we are attaching one event listener instead of many
+* Mitigates the risk of performance bottle neck
+* Less code - as we are writing one event listener instead of many
+* DOM manipulation - As we need to keep attaching the event listener to the child elements (esp incase of infinite scrolling)
+
+## 5. Limitation
+* All events are not bubbled up like blur, scroll, resize etc.
+* Sometimes we use stop propagation in the children so it won't support event delegation
